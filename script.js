@@ -9,7 +9,10 @@ function clearDisplay() {
 }
 
 function deleteLast() {
-    display.value = display.value.slice(0, -1);
+    if(display.value==="Error"){
+        display.value="";
+    }
+    else display.value = display.value.slice(0, -1);
 }
 
 function calculateResult() {
